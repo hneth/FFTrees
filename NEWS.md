@@ -21,10 +21,10 @@ Changes since last release:
 ## Minor changes
 
 - Deprecate the `rounding` argument (in `FFTrees()` and `fftrees_cuerank()`) in favor of the consistent `digits` argument. 
-When `rounding` is still provided, its value is used as `digits` (with a deprecation warning). 
+When `rounding` is still provided, its value is used as `digits` (with a deprecation warning).
 
 - Unify the internal cost sign convention: `add_stats()` now reports `cost`/`cost_dec` as positive magnitudes (consistent with `classtable()`), and cue/tree selection (`fftrees_cuerank()` and `fftrees_grow_fan()`) now explicitly minimizes `cost` 
-(i.e., maximizes cost efficiency); FFTs selected are unchanged. 
+(i.e., maximizes cost efficiency); FFTs selected are unchanged.
 
 - Replace **testthat** expectations in package functions by faster base R checks, so that **testthat** is now only suggested (rather than imported). Some error messages have changed. 
 
@@ -41,7 +41,7 @@ Fix minor bugs:
 - Fix `edit_nodes()` assigning values to wrong nodes when some `nodes` are missing from the FFT; 
 - Fix feedback messages of `select_nodes()` and `add_nodes()`; 
 - Fix errors for spelled-out `numthresh.method` values (e.g., `"median"`) and for `showcues()` without an `FFTrees` object; 
-- A `my.goal.fun` lacking some of `hi, fa, mi, cr` now yields a warning (not an error); 
+- `my.goal.fun` lacking some of `hi, fa, mi, cr` now yields a warning (not an error); 
 - `classtable()` now stops on vectors of unequal length; 
 - Remove dead code in `summary.FFTrees()` that referenced an undefined `params_num` variable and raised an error when summarizing a `FFTrees` object with a weighted-accuracy goal (e.g., `sens.w != .50`, or `goal = "wacc"`). 
 
@@ -50,10 +50,14 @@ Fix minor bugs:
 
 Maintenance:  
 
-- Improve test suite to boost speed and raise code coverage beyond 90%; 
-- Remove some debugging output when handling `NA` values in the criterion; 
+- Improve tests to boost speed and increase code coverage beyond 90%; 
+- Remove debugging output when handling `NA` values in the criterion; 
 - Update documentation and examples. 
 
+
+<!-- Development version: --> 
+
+<!-- The current development version of **FFTrees** is available at <https://github.com/ndphillips/FFTrees>. --> 
 
 
 <!-- Previous versions: --> 
@@ -101,11 +105,6 @@ Maintenance:
 - Fix a bug for missing plot title;  
 - Add `@aliases FFTrees-package` to documentation of main `FFTrees()` function; 
 - Remove redundant `data_old` folder. 
-
-
-<!-- Development version: --> 
-
-The current development version of **FFTrees** is available at <https://github.com/ndphillips/FFTrees>. 
 
 
 <!-- Previous versions: --> 
