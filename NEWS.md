@@ -26,7 +26,7 @@ When `rounding` is still provided, its value is used as `digits` (with a depreca
 - Unify the internal cost sign convention: `add_stats()` now reports `cost`/`cost_dec` as positive magnitudes (consistent with `classtable()`), and cue/tree selection (`fftrees_cuerank()` and `fftrees_grow_fan()`) now explicitly minimizes `cost` 
 (i.e., maximizes cost efficiency); FFTs selected are unchanged.
 
-- Replace **testthat** expectations in package functions by faster base R checks, so that **testthat** is now only suggested (rather than imported). Some error messages have changed. 
+- Replace **testthat** expectations in package functions by faster **base** R checks, so that **testthat** is now only suggested (rather than imported). Some error messages have changed. 
 
 
 <!-- Details: --> 
@@ -38,7 +38,7 @@ When `rounding` is still provided, its value is used as `digits` (with a depreca
 Fix minor bugs:
 
 - Fix a bug in `fact_clean()`, which compared a per-row vector to a scalar (via `all.equal()`) and thus removed _all_ test cases whenever the test set had more than one row; it now drops only cases with factor values that were not seen in the training data; 
-- Fix `edit_nodes()` assigning values to wrong nodes when some `nodes` are missing from the FFT; 
+- Fix `edit_nodes()` assigning values to wrong nodes when some `nodes` are missing from an FFT; 
 - Fix feedback messages of `select_nodes()` and `add_nodes()`; 
 - Fix errors for spelled-out `numthresh.method` values (e.g., `"median"`) and for `showcues()` without an `FFTrees` object; 
 - `my.goal.fun` lacking some of `hi, fa, mi, cr` now yields a warning (not an error); 
@@ -607,6 +607,6 @@ Thus, the main tree building function is now `FFTrees()` and the new tree object
 
 ------ 
 
-[File `NEWS.md` last updated on 2026-12-07.]
+[File `NEWS.md` last updated on 2026-12-08.]
 
 <!-- eof. -->
