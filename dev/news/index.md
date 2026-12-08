@@ -68,7 +68,7 @@ Fix minor bugs:
   `"median"`) and for
   [`showcues()`](https://www.nathanieldphillips.co/FFTrees/dev/reference/showcues.md)
   without an `FFTrees` object;
-- A `my.goal.fun` lacking some of `hi, fa, mi, cr` now yields a warning
+- `my.goal.fun` lacking some of `hi, fa, mi, cr` now yields a warning
   (not an error);
 - [`classtable()`](https://www.nathanieldphillips.co/FFTrees/dev/reference/classtable.md)
   now stops on vectors of unequal length;
@@ -80,9 +80,8 @@ Fix minor bugs:
 
 Maintenance:
 
-- Improve test suite to boost speed and raise code coverage beyond 90%;
-- Remove some debugging output when handling `NA` values in the
-  criterion;
+- Improve tests to boost speed and increase code coverage beyond 90%;
+- Remove debugging output when handling `NA` values in the criterion;
 - Update documentation and examples.
 
 ------------------------------------------------------------------------
@@ -135,9 +134,6 @@ Maintenance:
   [`FFTrees()`](https://www.nathanieldphillips.co/FFTrees/dev/reference/FFTrees.md)
   function;
 - Remove redundant `data_old` folder.
-
-The current development version of **FFTrees** is available at
-<https://github.com/ndphillips/FFTrees>.
 
 ------------------------------------------------------------------------
 

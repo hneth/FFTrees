@@ -69,15 +69,16 @@
 <li>Fix <code><a href="../reference/edit_nodes.html">edit_nodes()</a></code> assigning values to wrong nodes when some <code>nodes</code> are missing from the FFT;</li>
 <li>Fix feedback messages of <code><a href="../reference/select_nodes.html">select_nodes()</a></code> and <code><a href="../reference/add_nodes.html">add_nodes()</a></code>;</li>
 <li>Fix errors for spelled-out <code>numthresh.method</code> values (e.g., <code>"median"</code>) and for <code><a href="../reference/showcues.html">showcues()</a></code> without an <code>FFTrees</code> object;</li>
-<li>A <code>my.goal.fun</code> lacking some of <code>hi, fa, mi, cr</code> now yields a warning (not an error);</li>
+<li>
+<code>my.goal.fun</code> lacking some of <code>hi, fa, mi, cr</code> now yields a warning (not an error);</li>
 <li>
 <code><a href="../reference/classtable.html">classtable()</a></code> now stops on vectors of unequal length;</li>
 <li>Remove dead code in <code><a href="../reference/summary.FFTrees.html">summary.FFTrees()</a></code> that referenced an undefined <code>params_num</code> variable and raised an error when summarizing a <code>FFTrees</code> object with a weighted-accuracy goal (e.g., <code>sens.w != .50</code>, or <code>goal = "wacc"</code>).</li>
 </ul><!-- Package maintenance: --><p>Maintenance:</p>
-<ul><li>Improve test suite to boost speed and raise code coverage beyond 90%;</li>
-<li>Remove some debugging output when handling <code>NA</code> values in the criterion;</li>
+<ul><li>Improve tests to boost speed and increase code coverage beyond 90%;</li>
+<li>Remove debugging output when handling <code>NA</code> values in the criterion;</li>
 <li>Update documentation and examples.</li>
-</ul><!-- Previous versions: --><hr></div>
+</ul><!-- Development version: --><!-- The current development version of **FFTrees** is available at <https://github.com/ndphillips/FFTrees>. --><!-- Previous versions: --><hr></div>
 </div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="2.1.0" id="fftrees-210">FFTrees 2.1.0<a class="anchor" aria-label="anchor" href="#fftrees-210"></a></h2><p class="text-muted">CRAN release: 2025-09-02</p>
@@ -109,9 +110,7 @@
 <ul><li>Fix a bug for missing plot title;<br></li>
 <li>Add <code>@aliases FFTrees-package</code> to documentation of main <code><a href="../reference/FFTrees.html">FFTrees()</a></code> function;</li>
 <li>Remove redundant <code>data_old</code> folder.</li>
-</ul><!-- Development version: --><p>The current development version of <strong>FFTrees</strong> is available at <a href="https://github.com/ndphillips/FFTrees" class="external-link uri">https://github.com/ndphillips/FFTrees</a>.</p>
-<!-- Previous versions: -->
-<hr></div>
+</ul><!-- Previous versions: --><hr></div>
 </div>
     <div class="section level2">
 <h2 class="pkg-version" data-toc-text="2.0.0" id="fftrees-200">FFTrees 2.0.0<a class="anchor" aria-label="anchor" href="#fftrees-200"></a></h2><p class="text-muted">CRAN release: 2023-06-05</p>
