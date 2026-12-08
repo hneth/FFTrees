@@ -41,9 +41,9 @@ Changes since last release:
   now explicitly minimizes `cost` (i.e., maximizes cost efficiency);
   FFTs selected are unchanged.
 
-- Replace **testthat** expectations in package functions by faster base
-  R checks, so that **testthat** is now only suggested (rather than
-  imported). Some error messages have changed.
+- Replace **testthat** expectations in package functions by faster
+  **base** R checks, so that **testthat** is now only suggested (rather
+  than imported). Some error messages have changed.
 
 ### Details
 
@@ -58,7 +58,7 @@ Fix minor bugs:
   training data;
 - Fix
   [`edit_nodes()`](https://www.nathanieldphillips.co/FFTrees/dev/reference/edit_nodes.md)
-  assigning values to wrong nodes when some `nodes` are missing from the
+  assigning values to wrong nodes when some `nodes` are missing from an
   FFT;
 - Fix feedback messages of
   [`select_nodes()`](https://www.nathanieldphillips.co/FFTrees/dev/reference/select_nodes.md)
@@ -705,4 +705,4 @@ Changes since last release:
 
 ------------------------------------------------------------------------
 
-\[File `NEWS.md` last updated on 2026-12-07.\]
+\[File `NEWS.md` last updated on 2026-12-08.\]
